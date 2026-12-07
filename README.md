@@ -4,31 +4,75 @@
 
 **Ciência de Dados · Desenvolvimento de Software · Eletrônica & Embarcados**
 
-Mestre em Administração com foco em Ciência de Dados aplicada ao Ensino Superior,
-análise de dados e indicadores de performance. Transformo dados públicos e regras de
-negócio em produtos que funcionam — do backend ao circuito.
+Mestre em Administração com foco em Ciência de Dados aplicada ao Ensino Superior.
+Transformo dados públicos e regras de negócio em produtos que funcionam, do backend ao circuito.
 
-<a href="https://www.linkedin.com/in/marcio-alexandre-freire">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:maf27br@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<img src="https://img.shields.io/badge/Brasil-009C3B?style=for-the-badge&logoColor=FFDF00" alt="Brasil"/>
+<a href="https://olimpo.cloud/"><img src="https://img.shields.io/badge/Olimpo-olimpo.cloud-d83b01?style=for-the-badge" alt="Olimpo"/></a>
+<a href="https://github.com/maf27br/Cursos_LLM"><img src="https://img.shields.io/badge/Cursos-abertos-1d1c1a?style=for-the-badge" alt="Cursos abertos"/></a>
+<a href="https://www.linkedin.com/in/marcio-alexandre-freire"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:maf27br@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
 ---
 
-## 👋 Sobre mim
+## 🏛️ Olimpo: soluções no ar
 
-- 🎓 **Mestre em Administração** com pesquisa em ciência de dados e indicadores de performance.
-- 📊 **Engenharia de dados** com grandes bases públicas brasileiras — Receita Federal (CNPJ) e RAIS.
-- 🧩 **Desenvolvimento de software** — construo um portfólio de aplicações SaaS multi-tenant
-  (CRM, gestão para pequenos negócios e um hub de controle), do backend à interface.
-- 🔌 **Eletrônica e robótica** — projetos DIY com Arduino: rádios FM digitais, displays matriciais,
-  sensores, jogos e instrumentação.
-- 🌎 Brasil · comunicação em Português.
+<a href="https://olimpo.cloud/"><img src="assets/hero-olimpo.jpg" width="100%" alt="Página inicial do Olimpo"/></a>
+
+**Ferramentas forjadas por Hefesto.** Ferramentas simples e diretas, cada uma com uma função clara. Todas em **[olimpo.cloud](https://olimpo.cloud/)**.
+
+### Hermes · para corretores de seguros
+
+<a href="https://hermes.olimpo.cloud/"><img src="assets/hero-hermes.jpg" width="100%" alt="Página inicial do Hermes"/></a>
+
+**A renovação que você não viu é comissão que você perdeu.** A carteira inteira, do lead à renovação, com aviso do que vence.
+
+[Conhecer o Hermes →](https://hermes.olimpo.cloud/)
+
+### Hestia · para quem vive de revenda
+
+<a href="https://hestia.olimpo.cloud/"><img src="assets/hero-hestia.jpg" width="100%" alt="Página inicial do Hestia"/></a>
+
+**Seu caderninho virou app, e ganhou uma vitrine.** Sacola, fiado e cobrança no celular, com um link próprio para a cliente escolher e reservar.
+
+[Conhecer a Hestia →](https://hestia.olimpo.cloud/)
+
+### Midas · mesa de operações com dinheiro fictício
+
+<a href="https://midas.olimpo.cloud/"><img src="assets/hero-midas.jpg" width="100%" alt="Página inicial do Midas"/></a>
+
+**Tudo o que você toca vira teste, não prejuízo.** Carteiras com ativos da B3 comparadas com CDI, Ibovespa, dólar e ouro. Gratuito, com aprovação. Não é recomendação de investimento. Nasceu do curso de Finanças B3.
+
+[Conhecer o Midas →](https://midas.olimpo.cloud/)
+
+### Glaux · sistema de biblioteca
+
+<a href="https://glaux.olimpo.cloud/"><img src="assets/hero-glaux.jpg" width="100%" alt="Página inicial do Glaux"/></a>
+
+**A coruja de Atena guarda o saber da sua biblioteca.** Catálogo público, catalogação por ISBN e controle de empréstimos.
+
+[Conhecer o Glaux →](https://glaux.olimpo.cloud/)
+
+### Tyche · jogos no navegador
+
+<a href="https://tyche.olimpo.cloud/"><img src="assets/hero-tyche.jpg" width="100%" alt="Página inicial do Tyche"/></a>
+
+**A deusa da sorte comanda cada jogada.** Mais de 40 jogos no computador ou no celular, até sem internet. Acesso por convite.
+
+[Conhecer o Tyche →](https://tyche.olimpo.cloud/)
+
+### Argus · dados da educação no Brasil
+
+**Cem olhos sobre os dados públicos.** Censo Escolar e Superior, ENEM, e-MEC e CNPJs num só lugar, com grafo de rede societária. Acesso com login.
+
+[Abrir o Argus →](https://argus.olimpo.cloud/)
+
+---
+
+## 📚 Cursos abertos
+
+**[Cursos_LLM](https://github.com/maf27br/Cursos_LLM):** aprender construindo, em português. Um motor de inferência de LLM em C++, visão computacional do zero em Go e uma API de finanças. Coautoria com o Claude, da Anthropic.
 
 ---
 
@@ -46,6 +90,7 @@ negócio em produtos que funcionam — do backend ao circuito.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 ---
@@ -53,13 +98,6 @@ negócio em produtos que funcionam — do backend ao circuito.
 ## 📊 Engenharia de Dados
 
 Projetos que tratam bases públicas de grande volume — download, ETL e modelagem para análise.
-
-<a href="https://github.com/maf27br/R_base_cnpjs_RFB">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maf27br&repo=R_base_cnpjs_RFB&theme=tokyonight" alt="R_base_cnpjs_RFB"/>
-</a>
-<a href="https://github.com/maf27br/RAIS_GeoRef">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maf27br&repo=RAIS_GeoRef&theme=tokyonight" alt="RAIS_GeoRef"/>
-</a>
 
 - **[R_base_cnpjs_RFB](https://github.com/maf27br/R_base_cnpjs_RFB)** — pipeline em **R** que baixa e
   reconstrói a base completa de CNPJs da Receita Federal: **+72 milhões de estabelecimentos**,
@@ -71,31 +109,9 @@ Projetos que tratam bases públicas de grande volume — download, ETL e modelag
 
 ---
 
-## 💼 Desenvolvimento de Software
-
-Portfólio de produtos SaaS em desenvolvimento _(repositórios privados)_:
-
-- **Hub de controle (control plane)** — cadastros, assinaturas, onboarding e mensageria;
-  integração de pagamentos (Asaas), multi-tenant e conformidade LGPD. **Go + SQLite**.
-- **CRM de carteira de clientes** — gestão ponta a ponta para corretores, do lead ao contrato.
-  **Go + Vue 3**.
-- **Gestão para pequenos negócios (PWA)** — catálogo, estoque e vendas mobile-first, com
-  funcionamento offline. **Go + Vue 3 + PWA**.
-
-> Infraestrutura em **Docker** sobre **Oracle Cloud**, com deploy e observabilidade próprios.
-
----
-
 ## 🔌 Eletrônica & Sistemas Embarcados
 
 Projetos DIY com **Arduino / C++** — do rádio digital ao jogo em matriz de LEDs.
-
-<a href="https://github.com/maf27br/ARD.RADIO-FM_RDA5807M_RDS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maf27br&repo=ARD.RADIO-FM_RDA5807M_RDS&theme=tokyonight" alt="Rádio FM RDA5807M RDS"/>
-</a>
-<a href="https://github.com/maf27br/ARD.MAX7219_Pong">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maf27br&repo=ARD.MAX7219_Pong&theme=tokyonight" alt="MAX7219 Pong"/>
-</a>
 
 **Destaques por tema:**
 
@@ -108,21 +124,8 @@ Projetos DIY com **Arduino / C++** — do rádio digital ao jogo em matriz de LE
 
 ---
 
-## 📈 GitHub
-
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=maf27br&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maf27br&layout=compact&theme=tokyonight&langs_count=8"/>
-
-</div>
-
----
-
-<div align="center">
-
-_“Do dado ao circuito — construir é entender.”_
-
-Vamos conversar? → [LinkedIn](https://www.linkedin.com/in/marcio-alexandre-freire) · [maf27br@gmail.com](mailto:maf27br@gmail.com)
+_“Do dado ao circuito: construir é entender.”_
 
 </div>
