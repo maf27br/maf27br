@@ -104,8 +104,6 @@ Projetos que tratam bases públicas de grande volume — download, ETL e modelag
   **+69 milhões de empresas** e **+27 milhões de sócios** (competência 2026-07). Scripts de
   download, conversão e carga; a base (~40 GB) é regenerável, o repositório versiona só o código.
 - **[RAIS_GeoRef](https://github.com/maf27br/RAIS_GeoRef)** — georreferenciamento de dados da RAIS.
-- **[Mestrado — Censo Educacional](https://github.com/maf27br/Mestrado_Censo_Educacacional)** —
-  análise de indicadores da pesquisa de mestrado, em **R**.
 
 ---
 
