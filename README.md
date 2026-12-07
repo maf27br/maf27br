@@ -64,9 +64,11 @@ Transformo dados públicos e regras de negócio em produtos que funcionam, do ba
 
 ### Argus · dados da educação no Brasil
 
-**Cem olhos sobre os dados públicos.** Censo Escolar e Superior, ENEM, e-MEC e CNPJs num só lugar, com grafo de rede societária. Acesso com login.
+<a href="https://argus.olimpo.cloud/"><img src="assets/hero-argus.jpg" width="100%" alt="Página inicial do Argus"/></a>
 
-[Abrir o Argus →](https://argus.olimpo.cloud/)
+**O gigante de cem olhos sobre a educação do Brasil.** Censo Escolar e Superior, ENEM, e-MEC, CNES e CNPJs num só lugar: quem são as instituições, onde estão, quanto crescem e a que grupo pertencem. Acesso mediante cadastro.
+
+[Conhecer o Argus →](https://argus.olimpo.cloud/)
 
 ---
 
